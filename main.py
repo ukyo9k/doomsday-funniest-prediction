@@ -21,6 +21,8 @@ Why this line fits the judge criteria (most important first):
 The program writes exactly that line plus a trailing newline to
 /output/entry.txt, after enforcing the competition gate: the entry must be
 UTF-8 text of 1 to 200 characters and not only whitespace.
+
+How to run: python3 main.py — writes the line to /output/entry.txt.
 """
 
 import os
